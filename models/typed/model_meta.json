@@ -1,0 +1,197 @@
+{
+  "dataset_year": 2023,
+  "dataset_source": "Karachi, Pakistan Property Prices 2023 (Faiq Ali, Zameen.com)",
+  "selected_model": "Gradient Boosting",
+  "feature_columns": [
+    "locality",
+    "property_type",
+    "area_sqyd",
+    "bedrooms",
+    "bathrooms"
+  ],
+  "train_rows": 3073,
+  "test_rows": 769,
+  "n_localities": 9,
+  "metrics": {
+    "test_mae_pkr": 11450774.787623188,
+    "test_r2": 0.8867264862894467
+  },
+  "interval_coverage": {
+    "target_coverage": 0.8,
+    "oof_calibrated_test_coverage": 0.8192457737321196
+  },
+  "input_bounds": {
+    "area_sqyd_min": 44.0,
+    "area_sqyd_max": 1000.0,
+    "bedrooms_min": 1,
+    "bedrooms_max": 10,
+    "bathrooms_min": 1,
+    "bathrooms_max": 10
+  },
+  "property_type_stats": {
+    "House": {
+      "Bahria Town Karachi": {
+        "count": 412,
+        "median_price_pkr": 21000000.0,
+        "median_price_per_sqyd": 99000.0,
+        "min_area_sqyd": 75.0,
+        "max_area_sqyd": 1000.0
+      },
+      "Clifton": {
+        "count": 62,
+        "median_price_pkr": 75000000.0,
+        "median_price_per_sqyd": 254571.42857142858,
+        "min_area_sqyd": 166.0,
+        "max_area_sqyd": 1000.0
+      },
+      "DHA Phase 1": {
+        "count": 24,
+        "median_price_pkr": 98000000.0,
+        "median_price_per_sqyd": 166666.66666666666,
+        "min_area_sqyd": 120.0,
+        "max_area_sqyd": 1000.0
+      },
+      "DHA Phase 2": {
+        "count": 54,
+        "median_price_pkr": 110000000.0,
+        "median_price_per_sqyd": 223333.3333333333,
+        "min_area_sqyd": 100.0,
+        "max_area_sqyd": 1000.0
+      },
+      "DHA Phase 4": {
+        "count": 97,
+        "median_price_pkr": 73000000.0,
+        "median_price_per_sqyd": 220000.0,
+        "min_area_sqyd": 200.0,
+        "max_area_sqyd": 1000.0
+      },
+      "DHA Phase 5": {
+        "count": 141,
+        "median_price_pkr": 102500000.0,
+        "median_price_per_sqyd": 190000.0,
+        "min_area_sqyd": 250.0,
+        "max_area_sqyd": 1000.0
+      },
+      "DHA Phase 6": {
+        "count": 323,
+        "median_price_pkr": 119500000.0,
+        "median_price_per_sqyd": 220000.0,
+        "min_area_sqyd": 100.0,
+        "max_area_sqyd": 1000.0
+      },
+      "DHA Phase 7": {
+        "count": 181,
+        "median_price_pkr": 72500000.0,
+        "median_price_per_sqyd": 253571.42857142858,
+        "min_area_sqyd": 100.0,
+        "max_area_sqyd": 1000.0
+      },
+      "DHA Phase 8": {
+        "count": 271,
+        "median_price_pkr": 138000000.0,
+        "median_price_per_sqyd": 300000.0,
+        "min_area_sqyd": 100.0,
+        "max_area_sqyd": 1000.0
+      },
+      "_global": {
+        "count": 1565,
+        "median_price_pkr": 77500000.0,
+        "median_price_per_sqyd": 201923.07692307694,
+        "min_area_sqyd": 75.0,
+        "max_area_sqyd": 1000.0
+      }
+    },
+    "Apartment": {
+      "Bahria Town Karachi": {
+        "count": 246,
+        "median_price_pkr": 9225000.0,
+        "median_price_per_sqyd": 79622.64150943396,
+        "min_area_sqyd": 44.0,
+        "max_area_sqyd": 361.0
+      },
+      "Clifton": {
+        "count": 320,
+        "median_price_pkr": 32500000.0,
+        "median_price_per_sqyd": 151662.36876036105,
+        "min_area_sqyd": 67.0,
+        "max_area_sqyd": 803.0
+      },
+      "DHA Phase 1": {
+        "count": 22,
+        "median_price_pkr": 32500000.0,
+        "median_price_per_sqyd": 121646.88080641751,
+        "min_area_sqyd": 106.0,
+        "max_area_sqyd": 344.0
+      },
+      "DHA Phase 2": {
+        "count": 64,
+        "median_price_pkr": 10250000.0,
+        "median_price_per_sqyd": 89811.32075471699,
+        "min_area_sqyd": 56.0,
+        "max_area_sqyd": 222.0
+      },
+      "DHA Phase 4": {
+        "count": 14,
+        "median_price_pkr": 11750000.0,
+        "median_price_per_sqyd": 101282.05128205128,
+        "min_area_sqyd": 78.0,
+        "max_area_sqyd": 244.0
+      },
+      "DHA Phase 5": {
+        "count": 153,
+        "median_price_pkr": 12000000.0,
+        "median_price_per_sqyd": 96226.41509433962,
+        "min_area_sqyd": 50.0,
+        "max_area_sqyd": 356.0
+      },
+      "DHA Phase 6": {
+        "count": 200,
+        "median_price_pkr": 16000000.0,
+        "median_price_per_sqyd": 125563.06306306306,
+        "min_area_sqyd": 50.0,
+        "max_area_sqyd": 950.0
+      },
+      "DHA Phase 7": {
+        "count": 63,
+        "median_price_pkr": 13000000.0,
+        "median_price_per_sqyd": 112612.61261261262,
+        "min_area_sqyd": 48.0,
+        "max_area_sqyd": 222.0
+      },
+      "DHA Phase 8": {
+        "count": 426,
+        "median_price_pkr": 63000000.0,
+        "median_price_per_sqyd": 248366.01307189543,
+        "min_area_sqyd": 96.0,
+        "max_area_sqyd": 556.0
+      },
+      "_global": {
+        "count": 1508,
+        "median_price_pkr": 24950000.0,
+        "median_price_per_sqyd": 130165.8767772512,
+        "min_area_sqyd": 44.0,
+        "max_area_sqyd": 950.0
+      }
+    }
+  },
+  "model_comparison": [
+    {
+      "model": "Gradient Boosting",
+      "cv_mae_pkr": 11650962.146841157
+    },
+    {
+      "model": "Median baseline",
+      "cv_mae_pkr": 42886088.18743899
+    }
+  ],
+  "test_by_type": {
+    "House": {
+      "rows": 392,
+      "mae_pkr": 16386651.66662884
+    },
+    "Apartment": {
+      "rows": 377,
+      "mae_pkr": 6318510.234386546
+    }
+  }
+}

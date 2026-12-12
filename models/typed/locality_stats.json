@@ -1,0 +1,72 @@
+{
+  "Bahria Town Karachi": {
+    "count": 658,
+    "median_price_pkr": 16950000.0,
+    "median_price_per_sqyd": 89966.44295302013,
+    "min_area_sqyd": 44.0,
+    "max_area_sqyd": 1000.0
+  },
+  "Clifton": {
+    "count": 382,
+    "median_price_pkr": 36500000.0,
+    "median_price_per_sqyd": 164467.2131147541,
+    "min_area_sqyd": 67.0,
+    "max_area_sqyd": 1000.0
+  },
+  "DHA Phase 1": {
+    "count": 46,
+    "median_price_pkr": 50000000.0,
+    "median_price_per_sqyd": 133159.67497375686,
+    "min_area_sqyd": 106.0,
+    "max_area_sqyd": 1000.0
+  },
+  "DHA Phase 2": {
+    "count": 118,
+    "median_price_pkr": 20500000.0,
+    "median_price_per_sqyd": 118099.73652078916,
+    "min_area_sqyd": 56.0,
+    "max_area_sqyd": 1000.0
+  },
+  "DHA Phase 4": {
+    "count": 111,
+    "median_price_pkr": 70000000.0,
+    "median_price_per_sqyd": 211666.66666666666,
+    "min_area_sqyd": 78.0,
+    "max_area_sqyd": 1000.0
+  },
+  "DHA Phase 5": {
+    "count": 294,
+    "median_price_pkr": 38500000.0,
+    "median_price_per_sqyd": 137647.76451310862,
+    "min_area_sqyd": 50.0,
+    "max_area_sqyd": 1000.0
+  },
+  "DHA Phase 6": {
+    "count": 523,
+    "median_price_pkr": 77500000.0,
+    "median_price_per_sqyd": 183333.33333333334,
+    "min_area_sqyd": 50.0,
+    "max_area_sqyd": 1000.0
+  },
+  "DHA Phase 7": {
+    "count": 244,
+    "median_price_pkr": 46500000.0,
+    "median_price_per_sqyd": 220000.0,
+    "min_area_sqyd": 48.0,
+    "max_area_sqyd": 1000.0
+  },
+  "DHA Phase 8": {
+    "count": 697,
+    "median_price_pkr": 68500000.0,
+    "median_price_per_sqyd": 261044.1767068273,
+    "min_area_sqyd": 96.0,
+    "max_area_sqyd": 1000.0
+  },
+  "_global": {
+    "count": 3073,
+    "median_price_pkr": 45000000.0,
+    "median_price_per_sqyd": 170103.09278350516,
+    "min_area_sqyd": 44.0,
+    "max_area_sqyd": 1000.0
+  }
+}
