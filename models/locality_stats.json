@@ -1,0 +1,513 @@
+{
+  "Airport": {
+    "count": 9,
+    "median_price_pkr": 7500000.0,
+    "median_price_per_sqyd": 55556.0,
+    "min_area_sqyd": 99.0,
+    "max_area_sqyd": 233.0
+  },
+  "Allahwala Town": {
+    "count": 33,
+    "median_price_pkr": 2500000.0,
+    "median_price_per_sqyd": 46667.0,
+    "min_area_sqyd": 42.0,
+    "max_area_sqyd": 106.0
+  },
+  "Amil Colony": {
+    "count": 13,
+    "median_price_pkr": 45000000.0,
+    "median_price_per_sqyd": 168539.0,
+    "min_area_sqyd": 102.0,
+    "max_area_sqyd": 625.0
+  },
+  "Amir Khusro": {
+    "count": 11,
+    "median_price_pkr": 45000000.0,
+    "median_price_per_sqyd": 150000.0,
+    "min_area_sqyd": 94.0,
+    "max_area_sqyd": 1000.0
+  },
+  "Askari 5": {
+    "count": 165,
+    "median_price_pkr": 64500000.0,
+    "median_price_per_sqyd": 160000.0,
+    "min_area_sqyd": 278.0,
+    "max_area_sqyd": 500.0
+  },
+  "Bahria Town Karachi": {
+    "count": 634,
+    "median_price_pkr": 16900000.0,
+    "median_price_per_sqyd": 88000.0,
+    "min_area_sqyd": 35.0,
+    "max_area_sqyd": 1000.0
+  },
+  "Bath Island": {
+    "count": 78,
+    "median_price_pkr": 62250000.0,
+    "median_price_per_sqyd": 245599.0,
+    "min_area_sqyd": 150.0,
+    "max_area_sqyd": 560.0
+  },
+  "Bin Qasim Town": {
+    "count": 20,
+    "median_price_pkr": 13700000.0,
+    "median_price_per_sqyd": 112917.0,
+    "min_area_sqyd": 60.0,
+    "max_area_sqyd": 200.0
+  },
+  "Buffer Zone": {
+    "count": 24,
+    "median_price_pkr": 12500000.0,
+    "median_price_per_sqyd": 95833.0,
+    "min_area_sqyd": 60.0,
+    "max_area_sqyd": 240.0
+  },
+  "Cantt": {
+    "count": 11,
+    "median_price_pkr": 68000000.0,
+    "median_price_per_sqyd": 181333.0,
+    "min_area_sqyd": 102.0,
+    "max_area_sqyd": 550.0
+  },
+  "Chapal Courtyard": {
+    "count": 8,
+    "median_price_pkr": 10000000.0,
+    "median_price_per_sqyd": 102148.0,
+    "min_area_sqyd": 83.0,
+    "max_area_sqyd": 117.0
+  },
+  "Civil Lines": {
+    "count": 49,
+    "median_price_pkr": 60000000.0,
+    "median_price_per_sqyd": 237113.0,
+    "min_area_sqyd": 100.0,
+    "max_area_sqyd": 422.0
+  },
+  "Clifton": {
+    "count": 281,
+    "median_price_pkr": 38000000.0,
+    "median_price_per_sqyd": 163934.0,
+    "min_area_sqyd": 67.0,
+    "max_area_sqyd": 1000.0
+  },
+  "DHA City Karachi": {
+    "count": 13,
+    "median_price_pkr": 9800000.0,
+    "median_price_per_sqyd": 90426.0,
+    "min_area_sqyd": 61.0,
+    "max_area_sqyd": 311.0
+  },
+  "DHA Phase 1": {
+    "count": 28,
+    "median_price_pkr": 53750000.0,
+    "median_price_per_sqyd": 145000.0,
+    "min_area_sqyd": 165.0,
+    "max_area_sqyd": 1000.0
+  },
+  "DHA Phase 2": {
+    "count": 93,
+    "median_price_pkr": 22000000.0,
+    "median_price_per_sqyd": 124590.0,
+    "min_area_sqyd": 61.0,
+    "max_area_sqyd": 1000.0
+  },
+  "DHA Phase 4": {
+    "count": 100,
+    "median_price_pkr": 69950000.0,
+    "median_price_per_sqyd": 216667.0,
+    "min_area_sqyd": 100.0,
+    "max_area_sqyd": 1000.0
+  },
+  "DHA Phase 5": {
+    "count": 214,
+    "median_price_pkr": 80000000.0,
+    "median_price_per_sqyd": 160000.0,
+    "min_area_sqyd": 44.0,
+    "max_area_sqyd": 1000.0
+  },
+  "DHA Phase 6": {
+    "count": 423,
+    "median_price_pkr": 72000000.0,
+    "median_price_per_sqyd": 180000.0,
+    "min_area_sqyd": 50.0,
+    "max_area_sqyd": 1000.0
+  },
+  "DHA Phase 7": {
+    "count": 174,
+    "median_price_pkr": 47750000.0,
+    "median_price_per_sqyd": 237917.0,
+    "min_area_sqyd": 48.0,
+    "max_area_sqyd": 1000.0
+  },
+  "DHA Phase 8": {
+    "count": 446,
+    "median_price_pkr": 79500000.0,
+    "median_price_per_sqyd": 287755.0,
+    "min_area_sqyd": 50.0,
+    "max_area_sqyd": 1000.0
+  },
+  "Defence View Society": {
+    "count": 57,
+    "median_price_pkr": 15500000.0,
+    "median_price_per_sqyd": 99359.0,
+    "min_area_sqyd": 80.0,
+    "max_area_sqyd": 500.0
+  },
+  "Delhi Colony": {
+    "count": 10,
+    "median_price_pkr": 6250000.0,
+    "median_price_per_sqyd": 36147.0,
+    "min_area_sqyd": 50.0,
+    "max_area_sqyd": 200.0
+  },
+  "Emaar Crescent Bay": {
+    "count": 141,
+    "median_price_pkr": 65000000.0,
+    "median_price_per_sqyd": 261029.0,
+    "min_area_sqyd": 133.0,
+    "max_area_sqyd": 726.0
+  },
+  "Faisal Cantonment": {
+    "count": 14,
+    "median_price_pkr": 20250000.0,
+    "median_price_per_sqyd": 106875.0,
+    "min_area_sqyd": 100.0,
+    "max_area_sqyd": 500.0
+  },
+  "Federal B Area": {
+    "count": 217,
+    "median_price_pkr": 26000000.0,
+    "median_price_per_sqyd": 135000.0,
+    "min_area_sqyd": 60.0,
+    "max_area_sqyd": 600.0
+  },
+  "Frere Town": {
+    "count": 44,
+    "median_price_pkr": 40000000.0,
+    "median_price_per_sqyd": 199251.0,
+    "min_area_sqyd": 83.0,
+    "max_area_sqyd": 800.0
+  },
+  "Gadap Town": {
+    "count": 118,
+    "median_price_pkr": 15000000.0,
+    "median_price_per_sqyd": 102812.0,
+    "min_area_sqyd": 68.0,
+    "max_area_sqyd": 400.0
+  },
+  "Garden West": {
+    "count": 9,
+    "median_price_pkr": 17500000.0,
+    "median_price_per_sqyd": 110778.0,
+    "min_area_sqyd": 83.0,
+    "max_area_sqyd": 367.0
+  },
+  "Gizri": {
+    "count": 9,
+    "median_price_pkr": 13000000.0,
+    "median_price_per_sqyd": 79861.0,
+    "min_area_sqyd": 100.0,
+    "max_area_sqyd": 500.0
+  },
+  "Gohar Green City": {
+    "count": 25,
+    "median_price_pkr": 8800000.0,
+    "median_price_per_sqyd": 107692.0,
+    "min_area_sqyd": 39.0,
+    "max_area_sqyd": 240.0
+  },
+  "Gulistan-e-Jauhar": {
+    "count": 645,
+    "median_price_pkr": 19000000.0,
+    "median_price_per_sqyd": 103125.0,
+    "min_area_sqyd": 39.0,
+    "max_area_sqyd": 700.0
+  },
+  "Gulshan-e-Hadeed": {
+    "count": 18,
+    "median_price_pkr": 20500000.0,
+    "median_price_per_sqyd": 87917.0,
+    "min_area_sqyd": 120.0,
+    "max_area_sqyd": 500.0
+  },
+  "Gulshan-e-Iqbal": {
+    "count": 654,
+    "median_price_pkr": 26750000.0,
+    "median_price_per_sqyd": 126293.0,
+    "min_area_sqyd": 61.0,
+    "max_area_sqyd": 1000.0
+  },
+  "Gulshan-e-Kaneez Fatima": {
+    "count": 19,
+    "median_price_pkr": 18500000.0,
+    "median_price_per_sqyd": 110000.0,
+    "min_area_sqyd": 72.0,
+    "max_area_sqyd": 400.0
+  },
+  "Gulshan-e-Maymar": {
+    "count": 159,
+    "median_price_pkr": 17000000.0,
+    "median_price_per_sqyd": 122500.0,
+    "min_area_sqyd": 50.0,
+    "max_area_sqyd": 600.0
+  },
+  "Gulshan-e-Usman Housing Society": {
+    "count": 5,
+    "median_price_pkr": 17800000.0,
+    "median_price_per_sqyd": 145833.0,
+    "min_area_sqyd": 120.0,
+    "max_area_sqyd": 240.0
+  },
+  "Gulzar-e-Hijri": {
+    "count": 9,
+    "median_price_pkr": 13400000.0,
+    "median_price_per_sqyd": 99248.0,
+    "min_area_sqyd": 67.0,
+    "max_area_sqyd": 240.0
+  },
+  "Hill Park": {
+    "count": 7,
+    "median_price_pkr": 27000000.0,
+    "median_price_per_sqyd": 195489.0,
+    "min_area_sqyd": 133.0,
+    "max_area_sqyd": 500.0
+  },
+  "Jamshed Road": {
+    "count": 15,
+    "median_price_pkr": 15000000.0,
+    "median_price_per_sqyd": 102564.0,
+    "min_area_sqyd": 50.0,
+    "max_area_sqyd": 244.0
+  },
+  "Jamshed Town": {
+    "count": 63,
+    "median_price_pkr": 22500000.0,
+    "median_price_per_sqyd": 134615.0,
+    "min_area_sqyd": 72.0,
+    "max_area_sqyd": 1000.0
+  },
+  "Jinnah Avenue": {
+    "count": 23,
+    "median_price_pkr": 16000000.0,
+    "median_price_per_sqyd": 94017.0,
+    "min_area_sqyd": 58.0,
+    "max_area_sqyd": 450.0
+  },
+  "KDA Scheme 1": {
+    "count": 18,
+    "median_price_pkr": 95000000.0,
+    "median_price_per_sqyd": 293064.0,
+    "min_area_sqyd": 167.0,
+    "max_area_sqyd": 680.0
+  },
+  "Karachi Administration Employees Society": {
+    "count": 14,
+    "median_price_pkr": 14500000.0,
+    "median_price_per_sqyd": 118424.0,
+    "min_area_sqyd": 100.0,
+    "max_area_sqyd": 275.0
+  },
+  "Khalid Bin Walid Road": {
+    "count": 30,
+    "median_price_pkr": 34000000.0,
+    "median_price_per_sqyd": 182419.0,
+    "min_area_sqyd": 100.0,
+    "max_area_sqyd": 333.0
+  },
+  "Korangi": {
+    "count": 44,
+    "median_price_pkr": 3650000.0,
+    "median_price_per_sqyd": 56111.0,
+    "min_area_sqyd": 40.0,
+    "max_area_sqyd": 400.0
+  },
+  "Malir": {
+    "count": 248,
+    "median_price_pkr": 20300000.0,
+    "median_price_per_sqyd": 143150.0,
+    "min_area_sqyd": 39.0,
+    "max_area_sqyd": 500.0
+  },
+  "Malir Cantonment": {
+    "count": 115,
+    "median_price_pkr": 36500000.0,
+    "median_price_per_sqyd": 126126.0,
+    "min_area_sqyd": 120.0,
+    "max_area_sqyd": 762.0
+  },
+  "Mehmoodabad": {
+    "count": 22,
+    "median_price_pkr": 4350000.0,
+    "median_price_per_sqyd": 54801.0,
+    "min_area_sqyd": 61.0,
+    "max_area_sqyd": 140.0
+  },
+  "Navy Housing Scheme Karsaz": {
+    "count": 49,
+    "median_price_pkr": 102500000.0,
+    "median_price_per_sqyd": 292857.0,
+    "min_area_sqyd": 350.0,
+    "max_area_sqyd": 513.0
+  },
+  "Naya Nazimabad": {
+    "count": 37,
+    "median_price_pkr": 29600000.0,
+    "median_price_per_sqyd": 212500.0,
+    "min_area_sqyd": 120.0,
+    "max_area_sqyd": 240.0
+  },
+  "Nazimabad": {
+    "count": 67,
+    "median_price_pkr": 9000000.0,
+    "median_price_per_sqyd": 75188.0,
+    "min_area_sqyd": 53.0,
+    "max_area_sqyd": 800.0
+  },
+  "North Karachi": {
+    "count": 138,
+    "median_price_pkr": 10750000.0,
+    "median_price_per_sqyd": 105625.0,
+    "min_area_sqyd": 44.0,
+    "max_area_sqyd": 400.0
+  },
+  "North Nazimabad": {
+    "count": 359,
+    "median_price_pkr": 21000000.0,
+    "median_price_per_sqyd": 107500.0,
+    "min_area_sqyd": 70.0,
+    "max_area_sqyd": 1000.0
+  },
+  "Other": {
+    "count": 208,
+    "median_price_pkr": 15000000.0,
+    "median_price_per_sqyd": 103774.0,
+    "min_area_sqyd": 45.0,
+    "max_area_sqyd": 1000.0
+  },
+  "P & T Colony": {
+    "count": 19,
+    "median_price_pkr": 8000000.0,
+    "median_price_per_sqyd": 65000.0,
+    "min_area_sqyd": 89.0,
+    "max_area_sqyd": 389.0
+  },
+  "PECHS": {
+    "count": 149,
+    "median_price_pkr": 37000000.0,
+    "median_price_per_sqyd": 163934.0,
+    "min_area_sqyd": 61.0,
+    "max_area_sqyd": 1000.0
+  },
+  "Rashid Minhas Road": {
+    "count": 18,
+    "median_price_pkr": 30250000.0,
+    "median_price_per_sqyd": 130950.0,
+    "min_area_sqyd": 100.0,
+    "max_area_sqyd": 378.0
+  },
+  "Saadi Road": {
+    "count": 35,
+    "median_price_pkr": 11500000.0,
+    "median_price_per_sqyd": 79137.0,
+    "min_area_sqyd": 72.0,
+    "max_area_sqyd": 400.0
+  },
+  "Saadi Town": {
+    "count": 46,
+    "median_price_pkr": 23750000.0,
+    "median_price_per_sqyd": 159375.0,
+    "min_area_sqyd": 120.0,
+    "max_area_sqyd": 400.0
+  },
+  "Saddar Town": {
+    "count": 7,
+    "median_price_pkr": 17500000.0,
+    "median_price_per_sqyd": 144809.0,
+    "min_area_sqyd": 39.0,
+    "max_area_sqyd": 183.0
+  },
+  "Saima Luxury Homes": {
+    "count": 10,
+    "median_price_pkr": 21750000.0,
+    "median_price_per_sqyd": 131250.0,
+    "min_area_sqyd": 120.0,
+    "max_area_sqyd": 240.0
+  },
+  "Scheme 33": {
+    "count": 500,
+    "median_price_pkr": 17900000.0,
+    "median_price_per_sqyd": 112500.0,
+    "min_area_sqyd": 39.0,
+    "max_area_sqyd": 600.0
+  },
+  "Sea View Apartments": {
+    "count": 22,
+    "median_price_pkr": 48250000.0,
+    "median_price_per_sqyd": 155372.0,
+    "min_area_sqyd": 256.0,
+    "max_area_sqyd": 766.0
+  },
+  "Shadman": {
+    "count": 26,
+    "median_price_pkr": 22750000.0,
+    "median_price_per_sqyd": 169167.0,
+    "min_area_sqyd": 100.0,
+    "max_area_sqyd": 600.0
+  },
+  "Shah Faisal Town": {
+    "count": 68,
+    "median_price_pkr": 7650000.0,
+    "median_price_per_sqyd": 64432.0,
+    "min_area_sqyd": 44.0,
+    "max_area_sqyd": 267.0
+  },
+  "Shaheed Millat Road": {
+    "count": 60,
+    "median_price_pkr": 45000000.0,
+    "median_price_per_sqyd": 213429.0,
+    "min_area_sqyd": 89.0,
+    "max_area_sqyd": 500.0
+  },
+  "Shahra-e-Faisal": {
+    "count": 21,
+    "median_price_pkr": 21500000.0,
+    "median_price_per_sqyd": 131086.0,
+    "min_area_sqyd": 80.0,
+    "max_area_sqyd": 1000.0
+  },
+  "Surjani Town": {
+    "count": 33,
+    "median_price_pkr": 3800000.0,
+    "median_price_per_sqyd": 61364.0,
+    "min_area_sqyd": 40.0,
+    "max_area_sqyd": 240.0
+  },
+  "Taiser Town": {
+    "count": 12,
+    "median_price_pkr": 10500000.0,
+    "median_price_per_sqyd": 87500.0,
+    "min_area_sqyd": 120.0,
+    "max_area_sqyd": 240.0
+  },
+  "Tariq Road": {
+    "count": 11,
+    "median_price_pkr": 35000000.0,
+    "median_price_per_sqyd": 208333.0,
+    "min_area_sqyd": 131.0,
+    "max_area_sqyd": 267.0
+  },
+  "University Road": {
+    "count": 48,
+    "median_price_pkr": 13750000.0,
+    "median_price_per_sqyd": 89872.0,
+    "min_area_sqyd": 83.0,
+    "max_area_sqyd": 469.0
+  },
+  "_global": {
+    "count": 7522,
+    "median_price_pkr": 25500000.0,
+    "median_price_per_sqyd": 132489.0,
+    "min_area_sqyd": 35.0,
+    "max_area_sqyd": 1000.0
+  }
+}

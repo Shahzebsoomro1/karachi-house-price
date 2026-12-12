@@ -1,7 +1,20 @@
-﻿# Karachi House Price Estimator
+# Karachi House Price Estimator
 
 A Streamlit app for historical asking-price estimates with House / Apartment selection,
 price ranges, and property-type-specific locality benchmarks.
+
+## Estimator modes
+
+The default **General residential** mode restores all 72 original locality categories.
+It uses the original 2023 model, combining residential property types without claiming
+house/apartment-specific predictions. General model test MAE is PKR 8,164,107; interval
+coverage is 82.19%. Its metadata is in models/model_meta.json.
+
+The optional **House / Apartment** mode uses the separate labelled dataset covering nine
+localities. Its own estimates, locality medians, data source and evaluation metrics are
+shown when selected. Switching modes clears the previous result. The model statistics
+below describe this optional typed model, not the general model.
+
 
 ## Deploy on Streamlit Community Cloud
 

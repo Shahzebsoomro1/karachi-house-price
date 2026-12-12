@@ -42,9 +42,9 @@ h2, h3 { letter-spacing: -.02em; }
 
 
 @st.cache_resource
-def get_artifacts() -> tuple[Any, dict, dict, dict]:
+def get_artifacts(typed: bool = False) -> tuple[Any, dict, dict, dict]:
     """Load trusted project artifacts once per process."""
-    return load_artifacts(PROJECT_ROOT / "models" / "typed")
+    return load_artifacts(PROJECT_ROOT / "models" / "typed" if typed else None)
 
 
 def build_locality_frame(stats: dict) -> pd.DataFrame:
@@ -68,7 +68,8 @@ def result_card(label: str, value: str, detail: str, primary: bool = False) -> N
 def main() -> None:
     """Render the estimate, market explorer and model documentation."""
     try:
-        artifacts = get_artifacts()
+        typed = st.session_state.get("estimate_mode", "General residential (72 localities)") == "House / Apartment (9 localities)"
+        artifacts = get_artifacts(typed)
         _, _, stats, meta = artifacts
         localities = sorted(name for name in stats if not name.startswith("_"))
         if not localities:
@@ -85,8 +86,12 @@ def main() -> None:
     <div class="eyebrow">Karachi residential property / {meta['dataset_year']} data</div>
     <h1>Property price estimate</h1>
     <p>Compare an asking price with historical listings in the same locality.</p></header>''', unsafe_allow_html=True)
-    property_type = st.radio("Property type", ["House", "Apartment"], horizontal=True, key="property_type")
-    stats = meta["property_type_stats"][property_type]
+    st.radio("Estimate type", ["General residential (72 localities)", "House / Apartment (9 localities)"],
+             horizontal=True, key="estimate_mode", help="General estimates combine residential types. Choose House / Apartment for type-specific predictions where available.")
+    property_type = None
+    if typed:
+        property_type = st.radio("Property type", ["House", "Apartment"], horizontal=True, key="property_type")
+        stats = meta["property_type_stats"][property_type]
     localities = sorted(name for name in stats if not name.startswith("_"))
     frame = build_locality_frame(stats)
     artifacts = (artifacts[0], artifacts[1], stats, meta)
@@ -121,7 +126,7 @@ def main() -> None:
             st.info("Enter the property details above to calculate an estimate.")
         else:
             st.subheader("Estimated value")
-            st.caption(f"Last calculated: {result['property_type']} / {result['locality']} · {result['area_sqyd']:,.2f} sq yd · "
+            st.caption(f"Last calculated: {result.get('property_type') or 'General residential'} / {result['locality']} · {result['area_sqyd']:,.2f} sq yd · "
                        f"{result['bedrooms']} bedrooms · {result['bathrooms']} bathrooms. Submit again after changing the form.")
             c1, c2, c3 = st.columns(3)
             with c1:
@@ -150,7 +155,10 @@ def main() -> None:
                 st.caption(f"Range calibrated with out-of-fold training predictions; measured coverage on the held-out test set: "
                            f"{interval['oof_calibrated_test_coverage']:.2%}. Coverage is not a guarantee for one property.")
                 st.download_button("Download estimate", json.dumps(result, indent=2), "karachi-estimate.json", "application/json")
-        st.caption("House and Apartment use labelled listings. Area is the advertised size; the source does not consistently distinguish plot area from covered area.")
+        if typed:
+            st.caption("House and Apartment use labelled listings. Area is the advertised size; the source does not consistently distinguish plot area from covered area.")
+        else:
+            st.caption("General residential estimates combine houses, apartments and portions. The source does not label individual property types.")
 
     with market_tab:
         st.subheader("Locality prices")
@@ -188,7 +196,7 @@ def main() -> None:
         st.write(f"The cleaned dataset contains **{meta['train_rows'] + meta['test_rows']:,} listings**: "
                  f"**{meta['train_rows']:,}** for training and **{meta['test_rows']:,}** held out for evaluation.")
         with st.expander("How the estimate and range work", expanded=True):
-            st.write("Inputs are property type, locality, area in square yards, bedrooms and bathrooms. Encoders, imputers and feature transforms "
+            st.write(("Inputs include property type, " if typed else "Inputs include ") + "locality, area in square yards, bedrooms and bathrooms. Encoders, imputers and feature transforms "
                      "are fitted inside the model pipeline. Price-derived columns are excluded from the inputs.")
             st.write("Separate quantile models generate the range. Out-of-fold training predictions calibrate it; "
                      "the held-out test set measures coverage. The point estimate and range are fitted independently.")
@@ -196,8 +204,9 @@ def main() -> None:
             st.write(f"Source: {meta['dataset_source']} ({meta['dataset_year']}).")
             st.write("These are historical asking prices. Property condition and exact coordinates are unavailable. "
                      "Rare localities, unusual sizes and luxury properties can have larger errors. R² is a model fit statistic, not percentage accuracy.")
-            st.caption("Source references: [Kaggle dataset](https://www.kaggle.com/datasets/faiqali1/karachi-pakistan-property-prices-2023) · "
-                       "[dataset description](https://www.sisengai.com/blog/2024-January-04-Karachi-Property-Prices/KarachiPropertyPrices.html)")
+            source_url = ("https://www.kaggle.com/datasets/faiqali1/karachi-pakistan-property-prices-2023" if typed
+                          else "https://www.kaggle.com/datasets/swahajraza/karachi-house-prices-dataset-2023")
+            st.caption(f"[Dataset source]({source_url})")
     st.divider()
     st.caption("Karachi House Price Estimator | University AI project")
 
